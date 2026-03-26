@@ -1,0 +1,156 @@
+        body {
+            background-color: #260126;
+            padding: 15px;
+            font-family: Arial, Helvetica, sans-serif; /* Basado en Reto 4 */
+            margin: 0;
+        }
+
+        header {
+            width: 100%;
+            height: auto;
+            background-color: #F2884B;
+            color: white;
+            padding: 20px 0; /* Ajustado para que respire el texto */
+            border-radius: 20px;
+            text-align: center;
+            font-size: 40px;
+        }
+
+        nav {
+            background-color: #50F2E2;
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+            font-size: 25px;
+        }
+
+        nav ul li a {
+            color: #A65D03;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background-color: #260126;
+            color: #50F2E2; /* Ajuste para que se vea el texto al hacer hover */
+            border-radius: 20px;
+            padding: 5px 10px;
+        }
+
+        main {
+            width: 100%;
+            /* Quitamos el height fijo de 600px para que el contenido fluya */
+            min-height: 600px; 
+            background-color: #F2884B;
+            border-radius: 20px;
+            margin-top: 20px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* ESTILOS DE SECCIONES (Inspirado en Reto 4) */
+        section {
+            border: 2px solid white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            background-color: #260126;
+            font-size: 30px;
+            color: #F0F1F2;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        p, li {
+            color: white;
+            font-size: 18px;
+        }
+
+        /* ESTILOS DE TABLA GALERÍA (Basado en Reto 4) */
+        table {
+            width: 100%;
+            background-color: aliceblue;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 2px solid #260126;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            color: #260126;
+            font-weight: bold;
+        }
+
+        .img-galeria {
+            width: 100%;
+            max-width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* ESTILO FORMULARIO (Inspirado en Reto 7) */
+        .formulario-contacto {
+            background-color: #50F2E2;
+            padding: 25px;
+            border-radius: 15px;
+            color: #A65D03;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid #260126;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #260126;
+            color: #50F2E2;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            border-radius: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #F2884B;
+            color: #50F2E2;
+            text-align: center;
+            padding: 15px;
+            border-radius: 20px;
+            margin-top: 20px;
+            font-size: 20px;
+        }
